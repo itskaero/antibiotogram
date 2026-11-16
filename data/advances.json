@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-09T12:56:25.826Z",
+ "generated": "2026-11-16T12:49:17.175Z",
  "window": "last 120 days",
  "sources": [
   "PubMed E-utilities (guidelines, RCTs, meta-analyses, systematic reviews)",
@@ -7,6 +7,90 @@
  ],
  "failures": [],
  "items": [
+  {
+   "id": "pmid-43036192",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-11-16",
+   "title": "Antibiotic Prophylaxis in Metabolic and Bariatric Surgery: A Systematic Literature Review",
+   "journal": "Pol Przegl Chir",
+   "authors": "Lastovetskyi I, Zalewski G et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43036192/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43032096",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-11-14",
+   "title": "Biofilm formation and antibiofilm strategies in the Achromobacter genus: a scoping review",
+   "journal": "Front Cell Infect Microbiol",
+   "authors": "Jean-Pierre V, Jumas-Bilak E et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43032096/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43021125",
+   "source": "PubMed",
+   "kind": "Meta-Analysis",
+   "kingdom": "antibacterial",
+   "date": "2026-11-12",
+   "title": "Mapping the pneumococcal disease landscape in India: a meta-analysis of literature from 2007 to 2024 on serotype prevalence and antimicrobial resistance patterns",
+   "journal": "BMC Infect Dis",
+   "authors": "Taur S, Keny M et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43021125/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43020097",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antiviral",
+   "date": "2026-11-12",
+   "title": "Empirical tuberculosis treatment in infants living with HIV hospitalised with severe pneumonia in Africa (EMPIRICAL): a multicentre, randomised, open-label, 2 × 2 factorial, controlled superiority trial",
+   "journal": "Lancet",
+   "authors": "Domínguez-Rodríguez S, Tagarro A et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43020097/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43012219",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antibacterial",
+   "date": "2026-11-11",
+   "title": "[Clinical efficacy and mechanism of Liniao Tonglin decoction in treating UU-infected oligoasthenospermia with dampness-heat pouring down syndrome]",
+   "journal": "Zhonghua Nan Ke Xue",
+   "authors": "Zhu F, Li N et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43012219/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43009825",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-11-10",
+   "title": "Nafithromycin in community-acquired bacterial pneumonia: a focused systematic review of the human clinical development program",
+   "journal": "BMC Infect Dis",
+   "authors": "Sethubaskaran A, Kishor AR et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43009825/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43003928",
+   "source": "PubMed",
+   "kind": "Practice Guideline",
+   "kingdom": "antibacterial",
+   "date": "2026-11-09",
+   "title": "Clinical recommendations for the inpatient management of lower respiratory tract infections in children and adolescents with severe neurological impairment in Germany-2026 Update",
+   "journal": "Eur J Pediatr",
+   "authors": "Mauritz MD, von Both U et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43003928/",
+   "drugs": []
+  },
   {
    "id": "pmid-42980223",
    "source": "PubMed",
@@ -17,6 +101,18 @@
    "journal": "J Antimicrob Chemother",
    "authors": "Hewitt C, Llewelyn MJ et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42980223/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-42977758",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antibacterial",
+   "date": "2026-11-03",
+   "title": "A live biotherapeutic product for adult allogeneic hematopoietic cell transplantation recipients: a partially randomized, placebo-controlled phase 1b trial",
+   "journal": "Nat Med",
+   "authors": "Ponce DM, DeFilipp Z et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42977758/",
    "drugs": []
   },
   {
@@ -58,6 +154,18 @@
    ]
   },
   {
+   "id": "pmid-42951709",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antibacterial",
+   "date": "2026-10-28",
+   "title": "Optimizing first-line NALIRIFOX and exploring the role of the microbiota in second-line pancreatic cancer treatment: the PRODIGE 105-GERCOR 116 PANORAMIX trial",
+   "journal": "Dig Liver Dis",
+   "authors": "Delaye M, Hilmi M et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42951709/",
+   "drugs": []
+  },
+  {
    "id": "pmid-42949193",
    "source": "PubMed",
    "kind": "Systematic Review",
@@ -70,6 +178,18 @@
    "drugs": [
     "VAN"
    ]
+  },
+  {
+   "id": "pmid-42949671",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antifungal",
+   "date": "2026-10-28",
+   "title": "Human infections caused by filamentous basidiomycetes: A global systematic review",
+   "journal": "Med Mycol",
+   "authors": "Vinayan S, S N et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42949671/",
+   "drugs": []
   },
   {
    "id": "pmid-42947086",
@@ -110,21 +230,6 @@
    "drugs": []
   },
   {
-   "id": "pmid-42928111",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-10-26",
-   "title": "Azithromycin versus ceftriaxone for uncomplicated typhoid fever in children: a systematic review and meta-analysis of randomized controlled trials",
-   "journal": "BMC Infect Dis",
-   "authors": "Manzoor MU, Anwar A et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42928111/",
-   "drugs": [
-    "CRO",
-    "AZM"
-   ]
-  },
-  {
    "id": "pmid-42925421",
    "source": "PubMed",
    "kind": "Systematic Review",
@@ -135,32 +240,6 @@
    "authors": "Malieuze Nanfah MD, Yop Kite MM et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42925421/",
    "drugs": []
-  },
-  {
-   "id": "pmid-42912815",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-10-23",
-   "title": "Efficacy and safety of fluoroquinolones in the treatment of human brucellosis: A systematic review and meta-analysis",
-   "journal": "PLoS Negl Trop Dis",
-   "authors": "Mohammadi-Sartang M, Rafieipour N et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42912815/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42910750",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
-   "date": "2026-10-23",
-   "title": "Extended Ceftriaxone Prophylaxis and Postoperative Inflammation and Infection-Related Symptoms After Ureteral Lithotripsy with Negative Urine Cultures",
-   "journal": "J Vis Exp",
-   "authors": "Wei J, Liu M et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42910750/",
-   "drugs": [
-    "CRO"
-   ]
   },
   {
    "id": "pmid-42902159",
@@ -185,70 +264,6 @@
    "drugs": []
   },
   {
-   "id": "pmid-42887262",
-   "source": "PubMed",
-   "kind": "Meta-Analysis",
-   "kingdom": "antibacterial",
-   "date": "2026-10-16",
-   "title": "Quantitative risk assessment of Salmonella exposure along the chicken production-to-consumption chain in China combined with meta-analysis",
-   "journal": "Int J Food Microbiol",
-   "authors": "Xu C, Bian Z et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42887262/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42879303",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
-   "date": "2026-10-15",
-   "title": "The impact of prophylactic azithromycin on the developing preterm gut microbiome and resistome",
-   "journal": "Gut Microbes",
-   "authors": "Ahearn-Ford S, Aboklaish A et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42879303/",
-   "drugs": [
-    "AZM"
-   ]
-  },
-  {
-   "id": "pmid-42878177",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
-   "date": "2026-10-15",
-   "title": "Modulation of the gut microbiome and resistome by antibiotic use, but not by subsequent 2'-fucosyllactose intake, in adults with overweight or obesity",
-   "journal": "Gut Microbes",
-   "authors": "Vliex LMM, Godinho Mimoso IF et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42878177/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42871147",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
-   "date": "2026-10-14",
-   "title": "Gut microbial dynamics and antibiotic resistance during rifaximin therapy in severe cirrhosis: a ProPILA-Rifax ancillary study",
-   "journal": "Front Cell Infect Microbiol",
-   "authors": "Ladeira R, Biguenet A et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42871147/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42870516",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-10-14",
-   "title": "Global Prevalence of Vancomycin-Resistant Enterococcus faecium and Enterococcus faecalis Isolated From Clinical and Environmental Sources: A Systematic Review and Meta-Analysis",
-   "journal": "Microbiologyopen",
-   "authors": "Narimisa N, Navidifar T et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42870516/",
-   "drugs": [
-    "VAN"
-   ]
-  },
-  {
    "id": "pmid-42840011",
    "source": "PubMed",
    "kind": "Systematic Review",
@@ -270,6 +285,18 @@
    "journal": "Environ Res",
    "authors": "Dos Santos Rodrigues MI, de Carvalho MLM et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42778003/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-42777817",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antifungal",
+   "date": "2026-09-23",
+   "title": "Maximal Safe Resection and Targeted Intracavitary Therapy in Cladophialophora bantiana Brain Abscess: Illustration and Systematic Review",
+   "journal": "World Neurosurg",
+   "authors": "Taman M, Teshome AA et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42777817/",
    "drugs": []
   },
   {
@@ -307,6 +334,20 @@
    "authors": "Samadi Y, Ajmal Z et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42731055/",
    "drugs": []
+  },
+  {
+   "id": "pmid-42716123",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antiviral",
+   "date": "2026-09-09",
+   "title": "Clinical impact of baloxavir-induced PA I38T/M substitutions in diverse influenza populations: a systematic review and meta-analysis",
+   "journal": "Virus Res",
+   "authors": "Zhao Y, Fan H",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42716123/",
+   "drugs": [
+    "BAL"
+   ]
   },
   {
    "id": "pmid-42624345",
