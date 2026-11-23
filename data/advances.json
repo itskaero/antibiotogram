@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-16T12:49:17.175Z",
+ "generated": "2026-11-23T14:44:49.871Z",
  "window": "last 120 days",
  "sources": [
   "PubMed E-utilities (guidelines, RCTs, meta-analyses, systematic reviews)",
@@ -7,6 +7,72 @@
  ],
  "failures": [],
  "items": [
+  {
+   "id": "pmid-43069085",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-11-22",
+   "title": "Serotype 3 as a challenging phenotype in pneumococcal early-onset sepsis: case report and 25-year literature review",
+   "journal": "BMC Pediatr",
+   "authors": "De Los Santos AHM, Morán MEM et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43069085/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43066545",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antibacterial",
+   "date": "2026-11-21",
+   "title": "Antibiotic effects on gut-derived short chain fatty acid pools in healthy volunteers",
+   "journal": "Gut Microbes",
+   "authors": "Shremo Msdi A, Ayele H et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43066545/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43058715",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antifungal",
+   "date": "2026-11-19",
+   "title": "Randomized controlled trial of adjunctive zinc-containing vaginal hydrogel following fluconazole therapy for vulvovaginal candidiasis",
+   "journal": "BMC Womens Health",
+   "authors": "Rátonyi D, Kozma B et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43058715/",
+   "drugs": [
+    "FLU"
+   ]
+  },
+  {
+   "id": "pmid-43050477",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antibacterial",
+   "date": "2026-11-18",
+   "title": "Intrapartum oral azithromycin versus placebo alone or in combination with other antimicrobials on maternal infection in South East Asia",
+   "journal": "PLoS One",
+   "authors": "Patel AB, Kurhe K et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43050477/",
+   "drugs": [
+    "AZM"
+   ]
+  },
+  {
+   "id": "pmid-43036911",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-11-16",
+   "title": "Oritavancin for infective endocarditis: a systematic review of effectiveness, safety and dosing strategies",
+   "journal": "J Antimicrob Chemother",
+   "authors": "Giouglis P, Adali S et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43036911/",
+   "drugs": [
+    "ORI"
+   ]
+  },
   {
    "id": "pmid-43036192",
    "source": "PubMed",
@@ -20,16 +86,18 @@
    "drugs": []
   },
   {
-   "id": "pmid-43032096",
+   "id": "pmid-43024632",
    "source": "PubMed",
-   "kind": "Systematic Review",
+   "kind": "Randomized Controlled Trial",
    "kingdom": "antibacterial",
-   "date": "2026-11-14",
-   "title": "Biofilm formation and antibiofilm strategies in the Achromobacter genus: a scoping review",
-   "journal": "Front Cell Infect Microbiol",
-   "authors": "Jean-Pierre V, Jumas-Bilak E et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43032096/",
-   "drugs": []
+   "date": "2026-11-13",
+   "title": "Analysis of antimicrobial resistance in the LAKANA trial of azithromycin administration in Mali: A sub-study of a cluster randomized clinical trial",
+   "journal": "PLoS Med",
+   "authors": "Juma J, Luoma J et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43024632/",
+   "drugs": [
+    "AZM"
+   ]
   },
   {
    "id": "pmid-43021125",
@@ -41,6 +109,18 @@
    "journal": "BMC Infect Dis",
    "authors": "Taur S, Keny M et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43021125/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43020677",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-11-12",
+   "title": "Helicobacter pylori antibiotic resistance in Egypt exceeds eradication thresholds: systematic review and meta-analysis",
+   "journal": "Arab J Gastroenterol",
+   "authors": "Najeeb A, Hamed B et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43020677/",
    "drugs": []
   },
   {
@@ -140,46 +220,6 @@
    "drugs": []
   },
   {
-   "id": "pmid-42959153",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-10-30",
-   "title": "Global prevalence of vancomycin-resistant Enterococcus in patients with haematological malignancies: a systematic review and meta-analysis",
-   "journal": "Front Public Health",
-   "authors": "Aljebaly FSM",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42959153/",
-   "drugs": [
-    "VAN"
-   ]
-  },
-  {
-   "id": "pmid-42951709",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
-   "date": "2026-10-28",
-   "title": "Optimizing first-line NALIRIFOX and exploring the role of the microbiota in second-line pancreatic cancer treatment: the PRODIGE 105-GERCOR 116 PANORAMIX trial",
-   "journal": "Dig Liver Dis",
-   "authors": "Delaye M, Hilmi M et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42951709/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42949193",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-10-28",
-   "title": "Intra-wound Vancomycin Powder for Surgical Site Infection Prophylaxis in Spinal Surgery: A Systematic Review and Meta-analysis",
-   "journal": "J Vis Exp",
-   "authors": "Xianjun D",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42949193/",
-   "drugs": [
-    "VAN"
-   ]
-  },
-  {
    "id": "pmid-42949671",
    "source": "PubMed",
    "kind": "Systematic Review",
@@ -207,7 +247,7 @@
    "id": "pmid-42934652",
    "source": "PubMed",
    "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
+   "kingdom": "antifungal",
    "date": "2026-10-27",
    "title": "Efficacy of fosfomycin tromethamine powder in preventing biofilm-forming bacterial colonization on double-j stents in patients with upper urinary tract calculi",
    "journal": "BMC Urol",
@@ -216,18 +256,6 @@
    "drugs": [
     "FOS"
    ]
-  },
-  {
-   "id": "pmid-42934547",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-10-27",
-   "title": "Pyrexia of unknown origin (PUO) in South Asia: a systematic review of etiology, diagnostic gaps and management practices",
-   "journal": "BMC Infect Dis",
-   "authors": "Gupta B, Blanco N et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42934547/",
-   "drugs": []
   },
   {
    "id": "pmid-42925421",
@@ -422,20 +450,6 @@
    "authors": "Lai CW, Wenker SAM et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42554795/",
    "drugs": []
-  },
-  {
-   "id": "pmid-42500178",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antifungal",
-   "date": "2026-07-25",
-   "title": "Oteseconazole versus fluconazole in the treatment of acute candidiasis: a systematic review and meta-analysis",
-   "journal": "Rev Bras Ginecol Obstet",
-   "authors": "de Farias EH, Pereira AGA et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42500178/",
-   "drugs": [
-    "FLU"
-   ]
   }
  ]
 }
