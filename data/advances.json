@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T14:44:49.871Z",
+ "generated": "2026-11-30T15:34:00.456Z",
  "window": "last 120 days",
  "sources": [
   "PubMed E-utilities (guidelines, RCTs, meta-analyses, systematic reviews)",
@@ -7,6 +7,104 @@
  ],
  "failures": [],
  "items": [
+  {
+   "id": "pmid-43107856",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antibacterial",
+   "date": "2026-11-29",
+   "title": "Confirmatory Clindamycin Pharmacokinetics and Exposure-Response in Infants: Modeling Informed Drug Development in Action",
+   "journal": "Clin Transl Sci",
+   "authors": "Hochhalter C, Bloom BT et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43107856/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43093059",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-11-26",
+   "title": "Multidrug-Resistant Urinary Tract Infections During Pregnancy: A Systematic Review of Epidemiology, Risk Factors and Maternal and Neonatal Outcomes",
+   "journal": "Pathogens",
+   "authors": "Terzi I, Akinosoglou K",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43093059/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43093798",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antiviral",
+   "date": "2026-11-26",
+   "title": "Efficacy and Safety of Arbidol (Umifenovir) in Adults with Influenza and Other Acute Respiratory Viral Infections: A Systematic Review and Meta-Analysis",
+   "journal": "Viruses",
+   "authors": "Leneva I, Poromov A et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43093798/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43079386",
+   "source": "PubMed",
+   "kind": "Network Meta-Analysis",
+   "kingdom": "antibacterial",
+   "date": "2026-11-24",
+   "title": "Comparative efficacy and durability of DPP-1 Inhibitors, macrolides, and inhaled antibiotics for exacerbation prevention in bronchiectasis: a network meta-analysis",
+   "journal": "BMC Pulm Med",
+   "authors": "Xue Y, Zhang X et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43079386/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43079316",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-11-24",
+   "title": "Prevalence and antimicrobial resistance of Klebsiella pneumoniae among neonates with sepsis in Ethiopia: A systematic review and meta-analysis",
+   "journal": "BMC Infect Dis",
+   "authors": "Achame MS, Mulatie Z et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43079316/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43079293",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-11-24",
+   "title": "Antimicrobial lock therapy for catheter-related infections in cancer patients: a systematic review and meta-analysis",
+   "journal": "BMC Infect Dis",
+   "authors": "Delroba K, Shahrami B et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43079293/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43079294",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antiviral",
+   "date": "2026-11-24",
+   "title": "Effectiveness of baloxavir marboxil in reducing household influenza transmission: a systematic review",
+   "journal": "BMC Infect Dis",
+   "authors": "Niu B, Wu G et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43079294/",
+   "drugs": [
+    "BAL"
+   ]
+  },
+  {
+   "id": "pmid-43071141",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antibacterial",
+   "date": "2026-11-23",
+   "title": "Early clinical outcomes of the PERIQxA multicentre randomised double-blind trial evaluating postoperative antibiotics after perianal abscess drainage",
+   "journal": "Int J Colorectal Dis",
+   "authors": "Polaino-Moreno V, Ruiz-Antorán B et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43071141/",
+   "drugs": []
+  },
   {
    "id": "pmid-43069085",
    "source": "PubMed",
@@ -145,78 +243,6 @@
    "journal": "Zhonghua Nan Ke Xue",
    "authors": "Zhu F, Li N et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43012219/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-43009825",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-11-10",
-   "title": "Nafithromycin in community-acquired bacterial pneumonia: a focused systematic review of the human clinical development program",
-   "journal": "BMC Infect Dis",
-   "authors": "Sethubaskaran A, Kishor AR et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43009825/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-43003928",
-   "source": "PubMed",
-   "kind": "Practice Guideline",
-   "kingdom": "antibacterial",
-   "date": "2026-11-09",
-   "title": "Clinical recommendations for the inpatient management of lower respiratory tract infections in children and adolescents with severe neurological impairment in Germany-2026 Update",
-   "journal": "Eur J Pediatr",
-   "authors": "Mauritz MD, von Both U et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43003928/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42980223",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-11-04",
-   "title": "Addition of probenecid to beta-lactam antibiotics in the treatment of skin and soft tissue infections: a systematic review",
-   "journal": "J Antimicrob Chemother",
-   "authors": "Hewitt C, Llewelyn MJ et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42980223/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42977758",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
-   "date": "2026-11-03",
-   "title": "A live biotherapeutic product for adult allogeneic hematopoietic cell transplantation recipients: a partially randomized, placebo-controlled phase 1b trial",
-   "journal": "Nat Med",
-   "authors": "Ponce DM, DeFilipp Z et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42977758/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42975318",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
-   "date": "2026-11-03",
-   "title": "Rifamycin use and gut microbial antibiotic resistance genes in cirrhosis: Results from a double-blind, placebo-controlled clinical trial",
-   "journal": "Gut Microbes",
-   "authors": "Bajaj JS, Davis BC et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42975318/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42968069",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-11-01",
-   "title": "Prevalence, antimicrobial resistance, and molecular resistance determinants of non-typhoidal Salmonella in Nigeria: a systematic review and meta-analysis with a one health perspective",
-   "journal": "BMC Infect Dis",
-   "authors": "Akinbobola JS, Akinbobola RIA et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42968069/",
    "drugs": []
   },
   {
@@ -375,6 +401,20 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42716123/",
    "drugs": [
     "BAL"
+   ]
+  },
+  {
+   "id": "pmid-42673984",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antiviral",
+   "date": "2026-08-31",
+   "title": "Nirmatrelvir-ritonavir targeting viral persistence in post-COVID-19 condition (long COVID) in the USA (RECOVER-VITAL): a randomised, double-blind, placebo-controlled, phase 2 trial",
+   "journal": "Lancet Infect Dis",
+   "authors": "Baden LR, Shah NS et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42673984/",
+   "drugs": [
+    "NIM"
    ]
   },
   {
