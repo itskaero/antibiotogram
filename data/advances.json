@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T15:34:00.456Z",
+ "generated": "2026-12-07T15:29:45.286Z",
  "window": "last 120 days",
  "sources": [
   "PubMed E-utilities (guidelines, RCTs, meta-analyses, systematic reviews)",
@@ -7,6 +7,66 @@
  ],
  "failures": [],
  "items": [
+  {
+   "id": "pmid-43144860",
+   "source": "PubMed",
+   "kind": "Practice Guideline",
+   "kingdom": "antibacterial",
+   "date": "2026-12-06",
+   "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society]",
+   "journal": "Zhonghua Jie He He Hu Xi Za Zhi",
+   "authors": "Chinese Thoracic Society",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144860/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43141213",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-12-05",
+   "title": "Global comparative analysis of MRSA molecular epidemiology: positioning the Middle East in the global resistance landscape - a systematic review and meta-analysis",
+   "journal": "Front Public Health",
+   "authors": "Nimer NA",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43141213/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43137564",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antifungal",
+   "date": "2026-12-04",
+   "title": "Medical interventions for fungal keratitis",
+   "journal": "Cochrane Database Syst Rev",
+   "authors": "Burn H, Hoffman J et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43137564/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43120385",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-12-01",
+   "title": "Methicillin-resistant Staphylococcus aureus (MRSA): a systematic review and meta-analysis of prevalence and antibiotic resistance patterns in clinical isolates at health-care settings of South Asia",
+   "journal": "BMC Infect Dis",
+   "authors": "Singh I, Singh H et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120385/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43112038",
+   "source": "PubMed",
+   "kind": "Randomized Controlled Trial",
+   "kingdom": "antibacterial",
+   "date": "2026-11-30",
+   "title": "Beyond Defervescence: Algorithm-Guided Therapy Restrains Resistance and Antibiotic Escalation in Pediatric High-Risk Febrile Neutropenia",
+   "journal": "Asian Pac J Cancer Prev",
+   "authors": "Ilmana G, Karyanti MR et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43112038/",
+   "drugs": []
+  },
   {
    "id": "pmid-43107856",
    "source": "PubMed",
@@ -34,7 +94,7 @@
   {
    "id": "pmid-43093798",
    "source": "PubMed",
-   "kind": "Systematic Review",
+   "kind": "Meta-Analysis",
    "kingdom": "antiviral",
    "date": "2026-11-26",
    "title": "Efficacy and Safety of Arbidol (Umifenovir) in Adults with Influenza and Other Acute Respiratory Viral Infections: A Systematic Review and Meta-Analysis",
@@ -184,44 +244,6 @@
    "drugs": []
   },
   {
-   "id": "pmid-43024632",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
-   "date": "2026-11-13",
-   "title": "Analysis of antimicrobial resistance in the LAKANA trial of azithromycin administration in Mali: A sub-study of a cluster randomized clinical trial",
-   "journal": "PLoS Med",
-   "authors": "Juma J, Luoma J et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43024632/",
-   "drugs": [
-    "AZM"
-   ]
-  },
-  {
-   "id": "pmid-43021125",
-   "source": "PubMed",
-   "kind": "Meta-Analysis",
-   "kingdom": "antibacterial",
-   "date": "2026-11-12",
-   "title": "Mapping the pneumococcal disease landscape in India: a meta-analysis of literature from 2007 to 2024 on serotype prevalence and antimicrobial resistance patterns",
-   "journal": "BMC Infect Dis",
-   "authors": "Taur S, Keny M et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43021125/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-43020677",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-11-12",
-   "title": "Helicobacter pylori antibiotic resistance in Egypt exceeds eradication thresholds: systematic review and meta-analysis",
-   "journal": "Arab J Gastroenterol",
-   "authors": "Najeeb A, Hamed B et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43020677/",
-   "drugs": []
-  },
-  {
    "id": "pmid-43020097",
    "source": "PubMed",
    "kind": "Randomized Controlled Trial",
@@ -231,18 +253,6 @@
    "journal": "Lancet",
    "authors": "Domínguez-Rodríguez S, Tagarro A et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43020097/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-43012219",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antibacterial",
-   "date": "2026-11-11",
-   "title": "[Clinical efficacy and mechanism of Liniao Tonglin decoction in treating UU-infected oligoasthenospermia with dampness-heat pouring down syndrome]",
-   "journal": "Zhonghua Nan Ke Xue",
-   "authors": "Zhu F, Li N et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43012219/",
    "drugs": []
   },
   {
@@ -456,18 +466,6 @@
    "drugs": []
   },
   {
-   "id": "pmid-42580510",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antifungal",
-   "date": "2026-08-11",
-   "title": "Cellulitis-like cutaneous cryptococcosis revealing disseminated infection in a kidney transplant recipient: a case report and systematic review",
-   "journal": "Int J Infect Dis",
-   "authors": "Scaglione V, Melchiorri S et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42580510/",
-   "drugs": []
-  },
-  {
    "id": "pmid-42572992",
    "source": "PubMed",
    "kind": "Systematic Review",
@@ -477,18 +475,6 @@
    "journal": "Transpl Infect Dis",
    "authors": "Waller KMJ, Arvind S et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42572992/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42554795",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antiviral",
-   "date": "2026-08-05",
-   "title": "How Feasible is the Use of Saliva for Antiviral Therapeutic Drug Monitoring? A Systematic Review and Analysis",
-   "journal": "Clin Pharmacokinet",
-   "authors": "Lai CW, Wenker SAM et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42554795/",
    "drugs": []
   }
  ]
