@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:29:45.286Z",
+ "generated": "2026-12-14T20:58:25.462Z",
  "window": "last 120 days",
  "sources": [
   "PubMed E-utilities (guidelines, RCTs, meta-analyses, systematic reviews)",
@@ -7,6 +7,30 @@
  ],
  "failures": [],
  "items": [
+  {
+   "id": "pmid-43167742",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-12-11",
+   "title": "Global in vitro antimicrobial susceptibility profiles of Mycobacterium abscessus: a systematic review and meta-analysis",
+   "journal": "Ann Clin Microbiol Antimicrob",
+   "authors": "Oudomying N, Wongjarit K et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167742/",
+   "drugs": []
+  },
+  {
+   "id": "pmid-43149112",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antibacterial",
+   "date": "2026-12-07",
+   "title": "Prevalence, serovar distribution, and antimicrobial resistance of Salmonella in aquatic products from China: A systematic review and meta-analysis",
+   "journal": "Food Microbiol",
+   "authors": "Xu C, Shi Y et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149112/",
+   "drugs": []
+  },
   {
    "id": "pmid-43144860",
    "source": "PubMed",
@@ -218,32 +242,6 @@
    ]
   },
   {
-   "id": "pmid-43036911",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-11-16",
-   "title": "Oritavancin for infective endocarditis: a systematic review of effectiveness, safety and dosing strategies",
-   "journal": "J Antimicrob Chemother",
-   "authors": "Giouglis P, Adali S et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43036911/",
-   "drugs": [
-    "ORI"
-   ]
-  },
-  {
-   "id": "pmid-43036192",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antibacterial",
-   "date": "2026-11-16",
-   "title": "Antibiotic Prophylaxis in Metabolic and Bariatric Surgery: A Systematic Literature Review",
-   "journal": "Pol Przegl Chir",
-   "authors": "Lastovetskyi I, Zalewski G et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43036192/",
-   "drugs": []
-  },
-  {
    "id": "pmid-43020097",
    "source": "PubMed",
    "kind": "Randomized Controlled Trial",
@@ -254,6 +252,21 @@
    "authors": "Domínguez-Rodríguez S, Tagarro A et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43020097/",
    "drugs": []
+  },
+  {
+   "id": "pmid-42950985",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antifungal",
+   "date": "2026-10-28",
+   "title": "Intrastromal voriconazole and amphotericin B for fungal keratitis: A systematic review and meta-analysis",
+   "journal": "Ocul Surf",
+   "authors": "Gill K, Zaker A et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42950985/",
+   "drugs": [
+    "VOR",
+    "AMB"
+   ]
   },
   {
    "id": "pmid-42949671",
@@ -376,6 +389,20 @@
    "drugs": []
   },
   {
+   "id": "pmid-42767273",
+   "source": "PubMed",
+   "kind": "Systematic Review",
+   "kingdom": "antifungal",
+   "date": "2026-09-21",
+   "title": "Posaconazole Prophylaxis for the Prevention of Invasive Fungal Infections in Patients With Hematologic Malignancies: A Systematic Review and Meta-Analysis",
+   "journal": "Eur J Haematol",
+   "authors": "Phongkhun K, Thu MS et al.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42767273/",
+   "drugs": [
+    "POS"
+   ]
+  },
+  {
    "id": "pmid-42747618",
    "source": "PubMed",
    "kind": "Systematic Review",
@@ -437,44 +464,6 @@
    "journal": "Infect Genet Evol",
    "authors": "Costa RV, Cerilo-Filho M et al.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42624345/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42618875",
-   "source": "PubMed",
-   "kind": "Randomized Controlled Trial",
-   "kingdom": "antifungal",
-   "date": "2026-08-20",
-   "title": "Voriconazole versus itraconazole for antifungal prophylaxis in patients with graft-versus-host disease: A prospective randomized trial",
-   "journal": "Int J Hematol",
-   "authors": "Hayashi Y, Kanda Y et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42618875/",
-   "drugs": [
-    "VOR"
-   ]
-  },
-  {
-   "id": "pmid-42611892",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antifungal",
-   "date": "2026-08-18",
-   "title": "From visceral to visible: A systematic review and meta-analysis of post-kala-azar dermal leishmaniasis incidence, risk factors, and treatment outcomes in Eastern Africa",
-   "journal": "PLoS Negl Trop Dis",
-   "authors": "Abera EG, Megersa SW et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42611892/",
-   "drugs": []
-  },
-  {
-   "id": "pmid-42572992",
-   "source": "PubMed",
-   "kind": "Systematic Review",
-   "kingdom": "antiviral",
-   "date": "2026-08-10",
-   "title": "Human Herpesvirus 8 Causes a Wide Spectrum of Disease in Liver Transplant Recipients and May be Donor Derived: Case Series and Systematic Review of an Emerging Challenge",
-   "journal": "Transpl Infect Dis",
-   "authors": "Waller KMJ, Arvind S et al.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42572992/",
    "drugs": []
   }
  ]
